@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Portfolio | Dian</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"integrity="sha512-..." crossorigin="anonymous"referrerpolicy="no-referrer">
+
+</head>
+<body>
+    <!-- HEADER & NAVBAR  -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">Dian<span>.</span></div>
+
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <!-- HERO SECTION -->
+        <section id="hero" class="hero section reveal">
+            <div class="hero-content container">
+                <div class="hero-text">
+                    <h1>Hello, I'm <span>Dian</span></h1>
+                    <p class="hero-subtitle">
+                        A student who enjoys learning, experimenting, and creating projects through coding and design.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn primary-btn">View My Work</a>
+                        <a href="#contact" class="btn outline-btn">Contact Me</a>
+                    </div>
+                </div>
+
+                <div class="hero-card">
+                    <div class="hero-photo-wrapper">
+                        <img src="img/dian.jpg" alt="Portrait of Anya" class="hero-photo" />
+                        <div class="photo-ring"></div>
+                    </div>
+                    <p class="hero-card-name">Dian Mantong</p>
+                    <p class="hero-card-role">BS information technology <br>student</p>
+                    <div class="hero-glow"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="about section reveal">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <article>
+                        <p>
+                            Hi, I'm Dian Mantong. I am a student who wants to learn more about graphic design. I enjoy being creative and making things look good. This portfolio shows some of my work and what I am learning. I hope to keep getting better and learn new things every day.
+                        </p>
+                        <p>
+                            My goal is to become better at graphic design step by step. I want to learn how to make designs that are clear, creative, and useful. I hope to work on different kinds of design.
+                        </p>
+                    </article>
+
+                    <aside class="skills-card">
+                        <h3>Skills</h3>
+                        <ul>
+                            <li>Graphic Design</li>
+                            <li>UI/UX Design</li>
+                        </ul>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="projects section reveal">
+    <div class="container">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="projects-grid">
+            <article class="project-card">
+                <img src="img/typ.jpg"
+                 alt="Project"
+                 class="project-img"
+                 onclick="openModal(this)">
+                <p class="project-name">Typography</p>
+            </article>
+
+
+            <article class="project-card">
+                <img src="img/poster.png"
+                 alt="Project"
+                 class="project-img"
+                 onclick="openModal(this)">
+                <p class="project-name">Social Media Poster</p>
+            </article>
+
+            <article class="project-card">
+                <img src="img/calling card.png"
+                 alt="Project"
+                 class="project-img"
+                 onclick="openModal(this)">
+                <p class="project-name">Calling Card</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+            <div id="imageModal" class="image-modal">
+                   <span class="close-modal" onclick="closeModal()">&times;</span>
+                   <img class="modal-content" id="modalImg">
+            </div>
+
+
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact section reveal">
+            <div class="container">
+                <h2 class="section-title">Contact Me</h2>
+
+                <div class="contact-wrapper">
+                    <p class="contact-text">
+                        Have a question, project idea, or just want to say hi?
+                        Fill out the form below and I'll get back to you.
+                    </p>
+
+                    <form id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input id="name" name="name" type="text" placeholder="Your Name" />
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input id="email" name="email" type="email" placeholder="you@example.com" />
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message"
+                                      rows="4" placeholder="Your message..."></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+
+                        <button type="submit" class="btn primary-btn">
+                            Send Message
+                        </button>
+
+                        <p class="success-message" id="successMessage"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-content">
+        <a href="https://www.facebook.com/dian.nalla"
+           target="_blank"
+           class="footer-social">
+            <i class="fa-brands fa-facebook-f"></i>
+            <span class="social-name">Dian Mantong</span>
+        </a>
+
+        <p class="footer-note">Thank you! &hearts;</p>
+    </div>
+</footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
